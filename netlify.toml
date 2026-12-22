@@ -1,0 +1,9 @@
+[build]
+  # The site lives in this folder, not at the repository root.
+  publish = "kima-consultancy"
+
+# Keep links to the old location working.
+[[redirects]]
+  from = "/kima-consultancy/*"
+  to = "/:splat"
+  status = 301
