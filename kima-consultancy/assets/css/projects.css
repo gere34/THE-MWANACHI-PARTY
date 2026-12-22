@@ -1,0 +1,132 @@
+.projects-section {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  padding: clamp(1.5rem, 4vw, 3.5rem);
+  box-shadow: 0 12px 38px rgba(16, 45, 61, 0.04);
+  margin: 1rem 0 4rem;
+}
+
+.projects-subtitle {
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: var(--navy);
+  letter-spacing: -0.025em;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr));
+  gap: 1.25rem;
+  margin-top: 1.25rem;
+}
+
+.project-card {
+  background: #fbfcfc;
+  border-radius: 16px;
+  border: 1px solid var(--line);
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+}
+.project-card:hover {
+  transform: translateY(-3px);
+  border-color: #a6c7c8;
+  box-shadow: var(--shadow);
+}
+
+.project-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background: #e7eff0;
+}
+
+.project-card-content {
+  padding: 1.25rem 1.35rem 1.4rem;
+}
+
+.project-tag {
+  display: inline-block;
+  background: #e5f2f1;
+  color: var(--teal-dark);
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  padding: 0.25rem 0.9rem;
+  border-radius: 5px;
+  margin-bottom: 1rem;
+}
+.project-tag.reference {
+  background: #f7f0e4;
+  color: #875d20;
+}
+
+.project-card h3 {
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin-bottom: 0.6rem;
+  color: var(--navy);
+  line-height: 1.35;
+}
+.project-card p {
+  color: var(--muted);
+  font-size: 0.86rem;
+  margin-bottom: 1.2rem;
+}
+
+.project-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+  border-top: 1px solid var(--line);
+  padding-top: 0.85rem;
+  margin-top: 0.35rem;
+  line-height: 1.4;
+}
+.project-meta i {
+  color: var(--teal);
+  width: 18px;
+  text-align: center;
+}
+
+.project-credit {
+  color: var(--muted);
+  font-size: 0.75rem;
+  line-height: 1.5;
+  margin: 1rem 0 0;
+}
+
+.project-credit a {
+  color: var(--teal-dark);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.software-note {
+  margin-top: 2rem;
+  background: #edf4f3;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 1rem 1.2rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  align-items: center;
+}
+.software-label {
+  font-weight: 600;
+  color: var(--navy);
+}
+.software-badge {
+  background: var(--surface);
+  padding: 0.4rem 1.2rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font-weight: 500;
+  color: var(--teal-dark);
+}

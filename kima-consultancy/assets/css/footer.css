@@ -1,0 +1,13 @@
+footer {
+  text-align: center;
+  padding: 2rem 0 3rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+  border-top: 1px solid var(--line);
+  margin-top: 2rem;
+}
+.footer-meta {
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+  color: #84949c;
+}

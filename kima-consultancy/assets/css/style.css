@@ -1,0 +1,86 @@
+:root {
+  --navy: #102d3d;
+  --navy-deep: #0a202d;
+  --teal: #087f8c;
+  --teal-dark: #066875;
+  --gold: #dfad62;
+  --ink: #243947;
+  --muted: #637987;
+  --paper: #f3f6f6;
+  --surface: #ffffff;
+  --line: #dce5e7;
+  --shadow: 0 18px 45px rgba(16, 45, 61, 0.08);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--paper);
+  color: var(--ink);
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 2.5rem;
+}
+
+/* Shared button */
+.btn {
+  display: inline-block;
+  background: var(--teal);
+  color: white;
+  padding: 0.85rem 1.4rem;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.9rem;
+  transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+  border: none;
+  cursor: pointer;
+}
+.btn:hover {
+  background: var(--teal-dark);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(8, 127, 140, 0.2);
+}
+.btn-outline {
+  background: transparent;
+  border: 1.5px solid var(--teal);
+  color: var(--teal);
+}
+.btn-outline:hover {
+  background: var(--teal);
+  color: white;
+}
+
+/* Shared section headers */
+.section-header {
+  margin-bottom: 2rem;
+}
+.section-header h2 {
+  font-size: clamp(1.6rem, 2.5vw, 2.1rem);
+  font-weight: 600;
+  color: var(--navy);
+  letter-spacing: -0.04em;
+  margin-bottom: 0.55rem;
+}
+.section-header p {
+  color: var(--muted);
+  max-width: 700px;
+  font-size: 0.96rem;
+}
+
+section[id] {
+  scroll-margin-top: 2rem;
+}

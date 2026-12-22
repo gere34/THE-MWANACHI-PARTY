@@ -1,0 +1,71 @@
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: row;
+    gap: 0.75rem;
+    align-items: center;
+  }
+
+  .nav-toggle {
+    display: block;
+    margin-left: auto;
+    padding: 0.4rem;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    order: 3;
+    gap: 0.25rem;
+    padding: 0.5rem 0 0.75rem;
+  }
+  .nav-links a {
+    display: block;
+    padding: 0.6rem 0;
+  }
+  .nav-links.active {
+    display: flex;
+  }
+
+  .navbar > .btn {
+    display: none;
+  }
+
+  .hero {
+    padding: 2rem;
+    gap: 1.75rem;
+    margin-bottom: 3.5rem;
+  }
+  .hero-image {
+    flex-basis: 100%;
+    height: 380px;
+  }
+  .hero-stats { gap: 1.25rem 1.75rem; }
+  .section-header h2 { font-size: 2rem; }
+}
+
+@media (max-width: 480px) {
+  .container { padding: 0 1rem; }
+  .logo { gap: 0.55rem; }
+  .logo-text { font-size: 1.25rem; }
+  .logo-text span { font-size: 0.58rem; letter-spacing: 0.9px; }
+  .logo-icon { width: 40px; height: 40px; }
+  .hero {
+    padding: 1.5rem;
+    border-radius: 18px;
+  }
+  .hero-content h1 { font-size: 2.05rem; }
+  .hero-content p { font-size: 0.95rem; }
+  .hero-actions .btn { width: 100%; text-align: center; }
+  .hero-stats { gap: 1rem; }
+  .stat-item { flex: 1 1 28%; }
+  .stat-item h3 { font-size: 1.2rem; }
+  .stat-item p { font-size: 0.64rem; }
+  .hero-image { height: 310px; border-radius: 14px; }
+  .hero-image-caption { left: 0.7rem; right: 0.7rem; bottom: 0.7rem; padding: 0.7rem; }
+  .projects-section { border-radius: 18px; }
+  .project-card-content { padding: 1rem; }
+  .cta-section { border-radius: 18px; }
+  .cta-buttons .btn { width: 100%; }
+  .cta-contact { flex-direction: column; gap: 0.6rem; }
+}

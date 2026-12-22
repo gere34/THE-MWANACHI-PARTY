@@ -1,0 +1,161 @@
+{
+  "actual": [
+    {
+      "tag": "Residential buildings",
+      "title": "Residential building support",
+      "description": "Site supervision and inspection support for residential developments, including documentation and progress tracking.",
+      "image": "assets/images/residential-building.svg",
+      "imageAlt": "Illustration of a residential building under construction",
+      "icon": "fas fa-user-check",
+      "meta": "Site supervision & inspection",
+      "illustrative": false
+    },
+    {
+      "tag": "Road construction",
+      "title": "Road construction support",
+      "description": "Quantity surveying, BOQ preparation, and site documentation for road construction projects.",
+      "image": "assets/images/road-construction.svg",
+      "imageAlt": "Illustration of a newly constructed road through a landscape",
+      "icon": "fas fa-user-check",
+      "meta": "QS & BOQs + site supervision",
+      "illustrative": false
+    },
+    {
+      "tag": "Drainage & culverts",
+      "title": "Culvert & drainage works",
+      "description": "Measurement schedules, drainage documentation, and site inspection for drainage and culvert infrastructure.",
+      "image": "assets/images/drainage-culvert.svg",
+      "imageAlt": "Illustration of a concrete drainage culvert and water channel",
+      "icon": "fas fa-user-check",
+      "meta": "Site supervision & documentation",
+      "illustrative": false
+    },
+    {
+      "tag": "Structural detailing",
+      "title": "Structural design support",
+      "description": "AutoCAD drafting and detailing for structural elements, with exposure to design coordination and drawing registers.",
+      "image": "assets/images/structural-detail.svg",
+      "imageAlt": "Illustration of a structural plan on an engineering drawing",
+      "icon": "fas fa-user-check",
+      "meta": "AutoCAD drafting & detailing",
+      "illustrative": false
+    },
+    {
+      "tag": "Site supervision",
+      "title": "Site supervision & inspection",
+      "description": "On-site inspection support, progress reporting, and coordination with contractors and project teams.",
+      "image": "assets/images/residential-building.svg",
+      "imageAlt": "Illustration of a residential building under construction",
+      "icon": "fas fa-user-check",
+      "meta": "Core role: site supervision",
+      "illustrative": false
+    },
+    {
+      "tag": "Quantity surveying",
+      "title": "Quantity surveying & BOQs",
+      "description": "Preparation of bills of quantities, measurement schedules, and cost documentation using Excel.",
+      "image": "assets/images/structural-detail.svg",
+      "imageAlt": "Illustration of a structural plan on an engineering drawing",
+      "icon": "fas fa-user-check",
+      "meta": "Excel & BOQ preparation",
+      "illustrative": false
+    },
+    {
+      "tag": "Water infrastructure",
+      "title": "Water infrastructure support",
+      "description": "Documentation, measurement schedules, and site support for water-related infrastructure projects.",
+      "image": "assets/images/water-infrastructure.svg",
+      "imageAlt": "Illustration of water infrastructure with a storage tank and pipeline",
+      "icon": "fas fa-user-check",
+      "meta": "Site supervision & documentation",
+      "illustrative": false
+    },
+    {
+      "tag": "Commercial buildings",
+      "title": "Commercial building documentation",
+      "description": "Drawing register management, technical document preparation, and project coordination for commercial buildings.",
+      "image": "assets/images/structural-detail.svg",
+      "imageAlt": "Illustration of a structural plan on an engineering drawing",
+      "icon": "fas fa-user-check",
+      "meta": "Documentation & coordination",
+      "illustrative": false
+    }
+  ],
+  "references": [
+    {
+      "tag": "Road infrastructure",
+      "title": "Thika Superhighway",
+      "description": "A major road corridor connecting Nairobi and Thika, shown here as a public reference for highway and transport infrastructure.",
+      "image": "assets/images/thika-superhighway.jpg",
+      "imageAlt": "Photograph of the Thika Superhighway",
+      "icon": "fas fa-road",
+      "meta": "Highway corridor · Nairobi–Thika",
+      "reference": true,
+      "imageTitle": "The modern thika superhighway",
+      "imageAuthor": "Nbi101",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:The_modern_thika_superhighway.jpg",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "tag": "Rail infrastructure",
+      "title": "SGR bridge over Ngong Road",
+      "description": "A construction-stage view of the Standard Gauge Railway bridge crossing Ngong Road in Nairobi, a reference for rail and road interfaces.",
+      "image": "assets/images/ngong-road-sgr-bridge.jpg",
+      "imageAlt": "Construction of the Standard Gauge Railway bridge over Ngong Road",
+      "icon": "fas fa-train",
+      "meta": "Rail bridge · Ngong Road",
+      "reference": true,
+      "imageTitle": "Construction of Ngong Road SGR bridge",
+      "imageAuthor": "Macabe5387",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Construction_of_Ngong_Road_SGR_bridge.jpg",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "tag": "Pedestrian infrastructure",
+      "title": "Kenyatta University pedestrian crossing",
+      "description": "A pedestrian crossing project at Kenyatta University, presented as a public reference for campus access and pedestrian-safety infrastructure.",
+      "image": "assets/images/kenyatta-university-crossway.jpg",
+      "imageAlt": "Construction of a pedestrian crossing at Kenyatta University",
+      "icon": "fas fa-walking",
+      "meta": "Pedestrian access · Kenyatta University",
+      "reference": true,
+      "imageTitle": "Construction of a pedestrians cross way at Kenyatta University",
+      "imageAuthor": "Stephenwanjau",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Construction_of_a_pedestrians_cross_way_at_Kenyatta_University.JPG",
+      "imageLicense": "CC BY-SA 3.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "tag": "Commercial buildings",
+      "title": "Royalty House & Imperial Chambers",
+      "description": "Two high-rise buildings in Nairobi's central business district, shown as a public reference for commercial building development.",
+      "image": "assets/images/royalty-house-imperial-chambers.jpg",
+      "imageAlt": "Royalty House and Imperial Chambers in Nairobi",
+      "icon": "fas fa-building",
+      "meta": "Commercial buildings · Nairobi CBD",
+      "reference": true,
+      "imageTitle": "Royalty House (Nairobi) + Imperial Chambers (Nairobi), 2025 (01)",
+      "imageAuthor": "Bahnfrend",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Royalty_House_(Nairobi)_%2B_Imperial_Chambers_(Nairobi),_2025_(01).jpg",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "tag": "Urban construction",
+      "title": "Nairobi CBD construction site",
+      "description": "A tower-crane view of an active construction site in Nairobi's central business district, included as a general reference for urban building work.",
+      "image": "assets/images/nairobi-cbd-construction.jpg",
+      "imageAlt": "Tower crane above a construction site in Nairobi's central business district",
+      "icon": "fas fa-hard-hat",
+      "meta": "Building construction · Nairobi CBD",
+      "reference": true,
+      "imageTitle": "Tower crane at a construction site in Nairobi CBD",
+      "imageAuthor": "Samuel Kiongo",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Tower_crane_at_a_construction_site_in_Nairobi_CBD.jpg",
+      "imageLicense": "CC0",
+      "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ]
+}
